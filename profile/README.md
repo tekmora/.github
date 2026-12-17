@@ -23,6 +23,8 @@
 
   *Open tools for building software with AI agents, where a claim counts only with evidence behind it.*
 
+  **Community:** [Discord](https://discord.gg/xrNmh56vb7)
+
 </div>
 
 Tekmora is the GitHub organisation for these tools: an agent runtime and a
