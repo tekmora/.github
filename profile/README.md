@@ -1,68 +1,115 @@
 <!-- markdownlint-disable MD013 MD033 MD036 MD041 -->
-<!-- A centred header needs inline HTML, a banner image, a bold tagline and
-     badge lines past 80 columns, so those four rules are off for this file.
-     Same directive style as golusoris/.github. The prose below still wraps at
-     80. -->
+<!-- A centred header needs inline HTML, a banner image and badge
+     lines past 80 columns, so those four rules are off for this file.
+     The prose below still wraps at 80. -->
 <!-- SPDX-FileCopyrightText: Tekmora contributors -->
 <!-- SPDX-License-Identifier: EUPL-1.2 -->
 <div align="center">
 
-  <img src="tekmora-readme-banner.svg" alt="Tekmora — open tools for building software with AI agents, evidence before compute" height="120" />
+  <picture>
+    <source media="(max-width: 540px)" srcset="tekmora-phone.png">
+    <img src="tekmora-wide.png" alt="Tekmora — open tools for building software with AI agents, evidence before compute" width="100%">
+  </picture>
 
-  <!-- README-STANDARD badge block: one group, fixed order (VMAFx docs/README-STANDARD.md) -->
-  <!-- 4 standards -->
-  [![HISS-21](https://img.shields.io/badge/Standards-HISS--21-06b6d4?style=for-the-badge&logo=nasa&labelColor=111a35)](https://github.com/tekmora/.github/blob/main/AGENTS.md)
-  [![Conventional Commits](https://img.shields.io/badge/Commits-Conventional-8b5cf6?style=for-the-badge&logo=conventionalcommits&logoColor=white&labelColor=111a35)](https://www.conventionalcommits.org/en/v1.0.0/)
-  <!-- 5 licence -->
-  [![License](https://img.shields.io/badge/License-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](https://github.com/tekmora/.github/blob/main/LICENSE)
-  <!-- 6 support -->
-  [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-8b5cf6?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=111a35)](https://github.com/sponsors/lusoris)
-  [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-8b5cf6?style=for-the-badge&logo=kofi&logoColor=white&labelColor=111a35)](https://ko-fi.com/lusoris)
+Tekmora makes open tools for building software with AI agents, where a claim counts only with evidence.
 
-  **Evidence before compute.**
+[![20 Watts release](https://img.shields.io/github/v/release/tekmora/20-watts-was-enough?sort=semver&filter=v*&label=20%20Watts)](https://github.com/tekmora/20-watts-was-enough/releases)
+[![20 Watts checks](https://github.com/tekmora/20-watts-was-enough/actions/workflows/ci.yml/badge.svg)](https://github.com/tekmora/20-watts-was-enough/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/License-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](https://github.com/tekmora/.github/blob/main/LICENSE)
 
-  *Open tools for building software with AI agents, where a claim counts only with evidence behind it.*
-
-  **Community:** [Discord](https://discord.gg/xrNmh56vb7)
+  [Discord](https://discord.gg/xrNmh56vb7) · [Standards](https://github.com/tekmora/.github/blob/main/AGENTS.md) · [Plurano](https://github.com/plurano) · [GitHub Sponsors](https://github.com/sponsors/lusoris) · [Ko-fi](https://ko-fi.com/lusoris)
 
 </div>
 
-Tekmora is the GitHub organisation for these tools: an agent runtime and a
-community bot today, with more projects on their way here.
+The tools are for developers who check what agents claim.
 
----
+**Status:** `nucleus` ships released kernel packages, `mcp-images` publishes
+one container image, and `20-watts-was-enough` has releases. `epitrop` and
+`diallak` have early releases, and `diallak` is not live yet. The other
+projects have no release; `Aegis-OS` has no product image or hardware boot yet.
 
-## Why Tekmora
+## Start here
 
-Agents make claims fast: a test passes, a change is safe, a task is done.
-Tekmora tools aim to tie each such claim to evidence that anyone can check
-again. Epitrop records every job event and side-effect claim in a signed event
-log ([`internal/eventlog`](https://github.com/tekmora/epitrop/tree/main/internal/eventlog)),
-and Diallak answers with cited excerpts from the project documentation
-([ADR-0003](https://github.com/tekmora/diallak/blob/main/docs/adr/0003-answer-pipeline.md)).
+- **Govern a repository for coding agents:** compile one `AGENTS.md` and run
+  machine checks with [Praetor](https://tekmora.github.io/praetor/).
+- **Run the Codacy MCP server in a container:** pull
+  `ghcr.io/tekmora/codacy-mcp` from
+  [mcp-images](https://github.com/tekmora/mcp-images#images).
+- **Install hardened, signed Linux kernels:** use the released Debian packages
+  from [Nucleus](https://tekmora.github.io/nucleus/).
 
-### The name
+## Projects
 
-From Greek *tekmor*: a set goal, and the sign that shows the way to it. Said
-*TEK-mo-ra*.
+### Agents and governance
 
-## At a glance
+| Project | What it does | State |
+| :--- | :--- | :--- |
+| [**praetor**](https://tekmora.github.io/praetor/) | Governance engine for repositories (Go): compiles one `AGENTS.md` for several coding clients and runs machine checks; no release yet. | in development |
+| [**epitrop**](https://tekmora.github.io/epitrop/) | Agent runtime and task-graph engine (Go) with a signed job event log ([`internal/eventlog`](https://github.com/tekmora/epitrop/tree/main/internal/eventlog)). | early releases |
+| [**diallak**](https://github.com/tekmora/diallak) | Community bot (Go) that answers questions with cited sources ([design record](https://github.com/tekmora/diallak/blob/main/docs/adr/0003-answer-pipeline.md)); not live yet. | early releases |
 
-| Repository | What it is |
-| --- | --- |
-| [**epitrop**](https://github.com/tekmora/epitrop) | Agent runtime and task-graph engine for the Tekmora ecosystem (Go); [documentation](https://tekmora.github.io/epitrop/). Name: Epitrop (eh-PEE-trop), from Greek *epitropos*, appointed trustee. |
-| [**diallak**](https://github.com/tekmora/diallak) | Community bot for the Lusoris Discord hub that answers questions from the project documentation and cites its sources. Name: Diallak (dee-AHL-lak), from Greek *diallaktes*, the impartial mediator. |
+### Knowledge
 
-More projects are moving here from their earlier home. Each arrives with its
-first release under its new name.
+| Project | What it does | State |
+| :--- | :--- | :--- |
+| [**knowledge**](https://github.com/tekmora/knowledge) | Inventory collector, signed registry and MCP retrieval. | in development |
+| [**mcp-images**](https://github.com/tekmora/mcp-images) | Container images of third-party MCP servers; one image so far, for Codacy. | released |
+
+### Operating system
+
+| Project | What it does | State |
+| :--- | :--- | :--- |
+| [**Aegis-OS**](https://tekmora.github.io/Aegis-OS/) | Image-based Linux; no product image and no hardware boot yet. | in development |
+| [**nucleus**](https://tekmora.github.io/nucleus/) | Builds, hardens and signs Linux kernels as Debian packages for `imago`. | released |
+| [**imago**](https://tekmora.github.io/imago/) | Hardened OS image forge on Ubuntu 26.04. | in development |
+
+### Research
+
+| Project | What it does | State |
+| :--- | :--- | :--- |
+| [**20-watts-was-enough**](https://www.cordana.dev/) | Research blueprint for energy-efficient AI. | released |
+
+### How they relate
+
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'fontFamily': 'ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif', 'fontSize': '15px', 'primaryColor': '#111a35', 'primaryTextColor': '#e2e8f0', 'primaryBorderColor': '#3b82f6', 'lineColor': '#3b82f6', 'edgeLabelBackground': '#111a35', 'tertiaryColor': '#0b1020'}}}%%
+flowchart LR
+classDef input fill:#0b1020,stroke:#06b6d4,stroke-width:2px,color:#e2e8f0
+classDef step fill:#111a35,stroke:#3b82f6,stroke-width:2px,color:#e2e8f0
+classDef decide fill:#111a35,stroke:#8b5cf6,stroke-width:2px,color:#e2e8f0
+praetor["praetor<br/>repository governance"]:::decide
+repos["Tekmora repositories<br/>compiled AGENTS.md"]:::step
+nucleus["nucleus<br/>signed Linux kernels"]:::input
+imago["imago<br/>hardened OS images"]:::step
+knowledge["knowledge<br/>inventory and signed registry"]:::input
+mcp["MCP retrieval"]:::step
+praetor -->|checks| repos
+nucleus -->|kernels go into| imago
+knowledge -->|serves facts over| mcp
+```
+
+## Names
+
+- **Tekmora** (*TEK-mo-ra*): Greek *tekmor*, a set goal and the sign that shows
+  the way to it.
+- **Praetor** (*PREE-tor*): Latin *praetor*, a Roman magistrate whose rulings
+  set legal precedent.
+- **Epitrop** (*eh-PEE-trop*): Greek *epitropos*, appointed trustee.
+- **Diallak** (*dee-AHL-lak*): Greek *diallaktes*, impartial mediator.
 
 ## Contribute
 
-- **Questions and ideas:** join the project Discussions in
-  [epitrop](https://github.com/tekmora/epitrop/discussions) and
-  [diallak](https://github.com/tekmora/diallak/discussions).
+- **Questions and ideas:** join Discussions in
+  [praetor](https://github.com/tekmora/praetor/discussions),
+  [epitrop](https://github.com/tekmora/epitrop/discussions),
+  [diallak](https://github.com/tekmora/diallak/discussions),
+  [Aegis-OS](https://github.com/tekmora/Aegis-OS/discussions),
+  [nucleus](https://github.com/tekmora/nucleus/discussions) or
+  [imago](https://github.com/tekmora/imago/discussions), or
+  [Discord](https://discord.gg/xrNmh56vb7).
 - **Security:** report vulnerabilities privately through each repository's
-  security advisories ([epitrop](https://github.com/tekmora/epitrop/security/advisories/new),
+  security advisories
+  ([epitrop](https://github.com/tekmora/epitrop/security/advisories/new),
   [diallak](https://github.com/tekmora/diallak/security/advisories/new)).
 - **Code of conduct:** all community spaces follow the
   [Code of Conduct](https://github.com/tekmora/.github/blob/main/CODE_OF_CONDUCT.md).
@@ -70,11 +117,15 @@ first release under its new name.
 ## Support
 
 Sponsor the work on [GitHub Sponsors](https://github.com/sponsors/lusoris) or
-[Ko-fi](https://ko-fi.com/lusoris), any amount; no support or priority is sold.
+[Ko-fi](https://ko-fi.com/lusoris) in any amount; sponsorship buys no support
+or priority.
 
 ## Upstream and licence
 
-The libraries these projects build on live at
-[Plurano](https://github.com/plurano).
+Shared libraries live at [Plurano](https://github.com/plurano). Licence:
+EUPL-1.2 ([`LICENSE`](https://github.com/tekmora/.github/blob/main/LICENSE)).
 
-Licence: EUPL-1.2 ([`LICENSE`](https://github.com/tekmora/.github/blob/main/LICENSE)).
+[![HISS-21](https://img.shields.io/badge/Standards-HISS--21-06b6d4?style=for-the-badge&logo=nasa&labelColor=111a35)](https://github.com/tekmora/.github/blob/main/AGENTS.md)
+[![Conventional Commits](https://img.shields.io/badge/Commits-Conventional-8b5cf6?style=for-the-badge&logo=conventionalcommits&logoColor=white&labelColor=111a35)](https://www.conventionalcommits.org/en/v1.0.0/)
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-8b5cf6?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=111a35)](https://github.com/sponsors/lusoris)
+[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-8b5cf6?style=for-the-badge&logo=kofi&logoColor=white&labelColor=111a35)](https://ko-fi.com/lusoris)

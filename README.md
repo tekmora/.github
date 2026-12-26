@@ -44,7 +44,8 @@ the way to it. Said *TEK-mo-ra*. The profile explains it in full.
 ## Contribute
 
 Changes come as pull requests against `main`. Questions about a project go to
-that project's Discussions; the profile links each one.
+that project's Discussions, or to its issues where it has none; the profile
+links the Discussions.
 
 ## Support
 
