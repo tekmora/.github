@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD013 MD033 MD036 MD041 -->
-<!-- A centred header needs inline HTML, a banner image, a bold tagline and
-     badge lines past 80 columns, so those four rules are off for this file.
+<!-- A centred header needs inline HTML, a banner image and badge
+     lines past 80 columns, so those four rules are off for this file.
      The prose below still wraps at 80. -->
 <!-- SPDX-FileCopyrightText: Tekmora contributors -->
 <!-- SPDX-License-Identifier: EUPL-1.2 -->
@@ -21,19 +21,20 @@ Tekmora makes open tools for building software with AI agents, where a claim cou
 
 </div>
 
-They are for developers who check what agents claim.
+The tools are for developers who check what agents claim.
 
 **Status:** `nucleus` ships released kernel packages, `mcp-images` publishes
-container images, and `20-watts-was-enough` has releases. `praetor`
-has no release yet, the other projects are in development, and `Aegis-OS` has
-no product image or hardware boot yet.
+one container image, and `20-watts-was-enough` has releases. `epitrop` and
+`diallak` have early releases, and `diallak` is not live yet. The other
+projects have no release; `Aegis-OS` has no product image or hardware boot yet.
 
 ## Start here
 
 - **Govern a repository for coding agents:** compile one `AGENTS.md` and run
   machine checks with [Praetor](https://tekmora.github.io/praetor/).
-- **Run third-party MCP servers in containers:** pull a published image from
-  [mcp-images](https://tekmora.github.io/mcp-images/).
+- **Run the Codacy MCP server in a container:** pull
+  `ghcr.io/tekmora/codacy-mcp` from
+  [mcp-images](https://github.com/tekmora/mcp-images#images).
 - **Install hardened, signed Linux kernels:** use the released Debian packages
   from [Nucleus](https://tekmora.github.io/nucleus/).
 
@@ -44,15 +45,15 @@ no product image or hardware boot yet.
 | Project | What it does | State |
 | :--- | :--- | :--- |
 | [**praetor**](https://tekmora.github.io/praetor/) | Governance engine for repositories (Go): compiles one `AGENTS.md` for several coding clients and runs machine checks; no release yet. | in development |
-| [**epitrop**](https://tekmora.github.io/epitrop/) | Agent runtime and task-graph engine (Go) with a signed job event log ([`internal/eventlog`](https://github.com/tekmora/epitrop/tree/main/internal/eventlog)). | in development |
-| [**diallak**](https://tekmora.github.io/diallak/) | Community bot (Go) that answers questions with cited sources ([ADR-0003](https://github.com/tekmora/diallak/blob/main/docs/adr/0003-answer-pipeline.md)). | in development |
+| [**epitrop**](https://tekmora.github.io/epitrop/) | Agent runtime and task-graph engine (Go) with a signed job event log ([`internal/eventlog`](https://github.com/tekmora/epitrop/tree/main/internal/eventlog)). | early releases |
+| [**diallak**](https://github.com/tekmora/diallak) | Community bot (Go) that answers questions with cited sources ([design record](https://github.com/tekmora/diallak/blob/main/docs/adr/0003-answer-pipeline.md)); not live yet. | early releases |
 
 ### Knowledge
 
 | Project | What it does | State |
 | :--- | :--- | :--- |
-| [**knowledge**](https://tekmora.github.io/knowledge/) | Inventory collector, signed registry and MCP retrieval. | in development |
-| [**mcp-images**](https://tekmora.github.io/mcp-images/) | Container images of third-party MCP servers; image published. | released |
+| [**knowledge**](https://github.com/tekmora/knowledge) | Inventory collector, signed registry and MCP retrieval. | in development |
+| [**mcp-images**](https://github.com/tekmora/mcp-images) | Container images of third-party MCP servers; one image so far, for Codacy. | released |
 
 ### Operating system
 
@@ -99,8 +100,12 @@ knowledge -->|serves facts over| mcp
 ## Contribute
 
 - **Questions and ideas:** join Discussions in
-  [epitrop](https://github.com/tekmora/epitrop/discussions) and
-  [diallak](https://github.com/tekmora/diallak/discussions), or
+  [praetor](https://github.com/tekmora/praetor/discussions),
+  [epitrop](https://github.com/tekmora/epitrop/discussions),
+  [diallak](https://github.com/tekmora/diallak/discussions),
+  [Aegis-OS](https://github.com/tekmora/Aegis-OS/discussions),
+  [nucleus](https://github.com/tekmora/nucleus/discussions) or
+  [imago](https://github.com/tekmora/imago/discussions), or
   [Discord](https://discord.gg/xrNmh56vb7).
 - **Security:** report vulnerabilities privately through each repository's
   security advisories
