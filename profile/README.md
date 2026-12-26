@@ -6,25 +6,25 @@
 <!-- SPDX-License-Identifier: EUPL-1.2 -->
 <div align="center">
 
-  <img src="tekmora-readme-banner.svg" alt="Tekmora — open tools for building software with AI agents, evidence before compute" height="120" />
+  <picture>
+    <source media="(max-width: 540px)" srcset="tekmora-phone.png">
+    <img src="tekmora-wide.png" alt="Tekmora — open tools for building software with AI agents, evidence before compute" width="100%">
+  </picture>
 
-  [![HISS-21](https://img.shields.io/badge/Standards-HISS--21-06b6d4?style=for-the-badge&logo=nasa&labelColor=111a35)](https://github.com/tekmora/.github/blob/main/AGENTS.md)
-  [![Conventional Commits](https://img.shields.io/badge/Commits-Conventional-8b5cf6?style=for-the-badge&logo=conventionalcommits&logoColor=white&labelColor=111a35)](https://www.conventionalcommits.org/en/v1.0.0/)
-  [![License](https://img.shields.io/badge/License-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](https://github.com/tekmora/.github/blob/main/LICENSE)
-  [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-8b5cf6?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=111a35)](https://github.com/sponsors/lusoris)
-  [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-8b5cf6?style=for-the-badge&logo=kofi&logoColor=white&labelColor=111a35)](https://ko-fi.com/lusoris)
+Tekmora makes open tools for building software with AI agents, where a claim counts only with evidence.
 
-  **Evidence before compute.**
+[![20 Watts release](https://img.shields.io/github/v/release/tekmora/20-watts-was-enough?sort=semver&filter=v*&label=20%20Watts)](https://github.com/tekmora/20-watts-was-enough/releases)
+[![20 Watts checks](https://github.com/tekmora/20-watts-was-enough/actions/workflows/ci.yml/badge.svg)](https://github.com/tekmora/20-watts-was-enough/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/License-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](https://github.com/tekmora/.github/blob/main/LICENSE)
 
   [Discord](https://discord.gg/xrNmh56vb7) · [Standards](https://github.com/tekmora/.github/blob/main/AGENTS.md) · [Plurano](https://github.com/plurano) · [GitHub Sponsors](https://github.com/sponsors/lusoris) · [Ko-fi](https://ko-fi.com/lusoris)
 
 </div>
 
-Tekmora makes open tools for building software with AI agents, where a claim
-counts only with evidence. They are for developers who check what agents claim.
+They are for developers who check what agents claim.
 
 **Status:** `nucleus` ships released kernel packages, `mcp-images` publishes
-container images, and `20-watts-was-enough` has release candidates. `praetor`
+container images, and `20-watts-was-enough` has releases. `praetor`
 has no release yet, the other projects are in development, and `Aegis-OS` has
 no product image or hardware boot yet.
 
@@ -66,7 +66,7 @@ no product image or hardware boot yet.
 
 | Project | What it does | State |
 | :--- | :--- | :--- |
-| [**20-watts-was-enough**](https://www.cordana.dev/) | Research blueprint for energy-efficient AI; release candidates. | in development |
+| [**20-watts-was-enough**](https://www.cordana.dev/) | Research blueprint for energy-efficient AI. | released |
 
 ### How they relate
 
@@ -119,3 +119,8 @@ or priority.
 
 Shared libraries live at [Plurano](https://github.com/plurano). Licence:
 EUPL-1.2 ([`LICENSE`](https://github.com/tekmora/.github/blob/main/LICENSE)).
+
+[![HISS-21](https://img.shields.io/badge/Standards-HISS--21-06b6d4?style=for-the-badge&logo=nasa&labelColor=111a35)](https://github.com/tekmora/.github/blob/main/AGENTS.md)
+[![Conventional Commits](https://img.shields.io/badge/Commits-Conventional-8b5cf6?style=for-the-badge&logo=conventionalcommits&logoColor=white&labelColor=111a35)](https://www.conventionalcommits.org/en/v1.0.0/)
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-8b5cf6?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=111a35)](https://github.com/sponsors/lusoris)
+[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-8b5cf6?style=for-the-badge&logo=kofi&logoColor=white&labelColor=111a35)](https://ko-fi.com/lusoris)
