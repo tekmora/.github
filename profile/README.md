@@ -108,7 +108,11 @@ knowledge -->|serves facts over| mcp
   [Aegis-OS](https://github.com/tekmora/Aegis-OS/discussions),
   [nucleus](https://github.com/tekmora/nucleus/discussions) or
   [imago](https://github.com/tekmora/imago/discussions), or
-  [Discord](https://discord.gg/xrNmh56vb7).
+  [Discord](https://discord.gg/xrNmh56vb7). For
+  [knowledge](https://github.com/tekmora/knowledge/issues),
+  [mcp-images](https://github.com/tekmora/mcp-images/issues) and
+  [20-watts-was-enough](https://github.com/tekmora/20-watts-was-enough/issues),
+  open an issue.
 - **Security:** report vulnerabilities privately through the security advisories
   of [praetor](https://github.com/tekmora/praetor/security/advisories/new),
   [epitrop](https://github.com/tekmora/epitrop/security/advisories/new),
