@@ -113,9 +113,13 @@ knowledge -->|serves facts over| mcp
   of [praetor](https://github.com/tekmora/praetor/security/advisories/new),
   [epitrop](https://github.com/tekmora/epitrop/security/advisories/new),
   [diallak](https://github.com/tekmora/diallak/security/advisories/new),
+  [knowledge](https://github.com/tekmora/knowledge/security/advisories/new),
+  [mcp-images](https://github.com/tekmora/mcp-images/security/advisories/new),
   [imago](https://github.com/tekmora/imago/security/advisories/new) or
   [20-watts-was-enough](https://github.com/tekmora/20-watts-was-enough/security/advisories/new).
-  For the other projects, follow the `SECURITY.md` file in the repository.
+  For any other Tekmora project, use the
+  [praetor form](https://github.com/tekmora/praetor/security/advisories/new) and
+  name the project.
 - **Code of conduct:** all community spaces follow the
   [Code of Conduct](https://github.com/tekmora/.github/blob/main/CODE_OF_CONDUCT.md).
 
