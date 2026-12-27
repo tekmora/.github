@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD013 MD033 MD036 MD041 -->
 <!-- A centred header needs inline HTML, a banner image and badge
      lines past 80 columns, so those four rules are off for this file.
-     The prose below still wraps at 80. -->
+     The prose below the header still wraps at 80. -->
 <!-- SPDX-FileCopyrightText: Tekmora contributors -->
 <!-- SPDX-License-Identifier: EUPL-1.2 -->
 <div align="center">
@@ -32,9 +32,9 @@ projects have no release; `Aegis-OS` has no product image or hardware boot yet.
 
 - **Govern a repository for coding agents:** compile one `AGENTS.md` and run
   machine checks with [Praetor](https://tekmora.github.io/praetor/).
-- **Run the Codacy MCP server in a container:** pull
-  `ghcr.io/tekmora/codacy-mcp` from
-  [mcp-images](https://github.com/tekmora/mcp-images#images).
+- **Run the Codacy MCP server in a container:** copy the command from
+  [mcp-images](https://tekmora.github.io/mcp-images/getting-started/); it names
+  the image version.
 - **Install hardened, signed Linux kernels:** use the released Debian packages
   from [Nucleus](https://tekmora.github.io/nucleus/).
 
@@ -52,8 +52,8 @@ projects have no release; `Aegis-OS` has no product image or hardware boot yet.
 
 | Project | What it does | State |
 | :--- | :--- | :--- |
-| [**knowledge**](https://github.com/tekmora/knowledge) | Inventory collector, signed registry and MCP retrieval. | in development |
-| [**mcp-images**](https://github.com/tekmora/mcp-images) | Container images of third-party MCP servers; one image so far, for Codacy. | released |
+| [**knowledge**](https://github.com/tekmora/knowledge) | Inventory indexer, signed registry and MCP retrieval. | in development |
+| [**mcp-images**](https://tekmora.github.io/mcp-images/) | Container images of third-party MCP servers; one image so far, for Codacy. | released |
 
 ### Operating system
 
@@ -73,7 +73,7 @@ projects have no release; `Aegis-OS` has no product image or hardware boot yet.
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'fontFamily': 'ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif', 'fontSize': '15px', 'primaryColor': '#111a35', 'primaryTextColor': '#e2e8f0', 'primaryBorderColor': '#3b82f6', 'lineColor': '#3b82f6', 'edgeLabelBackground': '#111a35', 'tertiaryColor': '#0b1020'}}}%%
-flowchart LR
+flowchart TD
 classDef input fill:#0b1020,stroke:#06b6d4,stroke-width:2px,color:#e2e8f0
 classDef step fill:#111a35,stroke:#3b82f6,stroke-width:2px,color:#e2e8f0
 classDef decide fill:#111a35,stroke:#8b5cf6,stroke-width:2px,color:#e2e8f0
@@ -84,7 +84,9 @@ imago["imago<br/>hardened OS images"]:::step
 knowledge["knowledge<br/>inventory and signed registry"]:::input
 mcp["MCP retrieval"]:::step
 praetor -->|checks| repos
+repos ~~~ nucleus
 nucleus -->|kernels go into| imago
+imago ~~~ knowledge
 knowledge -->|serves facts over| mcp
 ```
 
@@ -107,10 +109,13 @@ knowledge -->|serves facts over| mcp
   [nucleus](https://github.com/tekmora/nucleus/discussions) or
   [imago](https://github.com/tekmora/imago/discussions), or
   [Discord](https://discord.gg/xrNmh56vb7).
-- **Security:** report vulnerabilities privately through each repository's
-  security advisories
-  ([epitrop](https://github.com/tekmora/epitrop/security/advisories/new),
-  [diallak](https://github.com/tekmora/diallak/security/advisories/new)).
+- **Security:** report vulnerabilities privately through the security advisories
+  of [praetor](https://github.com/tekmora/praetor/security/advisories/new),
+  [epitrop](https://github.com/tekmora/epitrop/security/advisories/new),
+  [diallak](https://github.com/tekmora/diallak/security/advisories/new),
+  [imago](https://github.com/tekmora/imago/security/advisories/new) or
+  [20-watts-was-enough](https://github.com/tekmora/20-watts-was-enough/security/advisories/new).
+  For the other projects, follow the `SECURITY.md` file in the repository.
 - **Code of conduct:** all community spaces follow the
   [Code of Conduct](https://github.com/tekmora/.github/blob/main/CODE_OF_CONDUCT.md).
 
