@@ -21,13 +21,6 @@ Tekmora makes open tools for building software with AI agents, where a claim cou
 
 </div>
 
-The tools are for developers who check what agents claim.
-
-**Status:** `nucleus` ships released kernel packages, `mcp-images` publishes
-one container image, and `20-watts-was-enough` has releases. `epitrop` and
-`diallak` have early releases, and `diallak` is not live yet. The other
-projects have no release; `Aegis-OS` has no product image or hardware boot yet.
-
 ## Start here
 
 - **Govern a repository for coding agents:** compile one `AGENTS.md` and run
@@ -37,37 +30,61 @@ projects have no release; `Aegis-OS` has no product image or hardware boot yet.
   the image version.
 - **Install hardened, signed Linux kernels:** use the released Debian packages
   from [Nucleus](https://tekmora.github.io/nucleus/).
+- **Share a GPU between models.** [Preview QDO](https://tekmora.github.io/qdo/) to see how it drains pending requests before a model swap.
 
 ## Projects
 
 ### Agents and governance
 
-| Project | What it does | State |
-| :--- | :--- | :--- |
-| [**praetor**](https://tekmora.github.io/praetor/) | Governance engine for repositories (Go): compiles one `AGENTS.md` for several coding clients and runs machine checks; no release yet. | in development |
-| [**epitrop**](https://tekmora.github.io/epitrop/) | Agent runtime and task-graph engine (Go) with a signed job event log ([`internal/eventlog`](https://github.com/tekmora/epitrop/tree/main/internal/eventlog)). | early releases |
-| [**diallak**](https://github.com/tekmora/diallak) | Community bot (Go) that answers questions with cited sources ([design record](https://github.com/tekmora/diallak/blob/main/docs/adr/0003-answer-pipeline.md)); not live yet. | early releases |
+- [**praetor**](https://tekmora.github.io/praetor/) · *in development*<br>
+  Governance engine for repositories (Go): compiles one `AGENTS.md` for several coding clients and runs machine checks; no release yet.
+
+- [**epitrop**](https://tekmora.github.io/epitrop/) · *early releases*<br>
+  Agent runtime and task-graph engine (Go) with a signed job event log ([`internal/eventlog`](https://github.com/tekmora/epitrop/tree/main/internal/eventlog)).
+
+- [**diallak**](https://tekmora.github.io/diallak/) · *early releases*<br>
+  Community bot (Go) that answers questions with cited sources ([design record](https://github.com/tekmora/diallak/blob/main/docs/adr/0003-answer-pipeline.md)); not live yet.
+
+- [**ActaSig**](https://tekmora.github.io/actasig/) · *in development*<br>
+  Packages task evidence for review and checks whether a decision covers the recorded work.
 
 ### Knowledge
 
-| Project | What it does | State |
-| :--- | :--- | :--- |
-| [**knowledge**](https://github.com/tekmora/knowledge) | Inventory indexer, signed registry and MCP retrieval. | in development |
-| [**mcp-images**](https://tekmora.github.io/mcp-images/) | Container images of third-party MCP servers; one image so far, for Codacy. | released |
+- [**knowledge**](https://tekmora.github.io/knowledge/) · *in development*<br>
+  Inventory indexer, signed registry and MCP retrieval.
+
+- [**mcp-images**](https://tekmora.github.io/mcp-images/) · *released*<br>
+  Container images of third-party MCP servers; one image so far, for Codacy.
+
+### Model serving and GPUs
+
+- [**QDO**](https://tekmora.github.io/qdo/) · *in development*<br>
+  Drains queued requests before swapping language models on a GPU.
+
+- [**Cordana Gateway**](https://tekmora.github.io/gateway/) · *in development*<br>
+  Lets agents inspect a LiteLLM proxy through a fixed set of read-only queries.
+
+- [**XeVisor**](https://tekmora.github.io/xevisor/) · *in development*<br>
+  Reports Intel Xe GPU memory use to Prometheus and can limit memory per container.
+
+- [**Nodavia**](https://tekmora.github.io/nodavia/) · *design proposal*<br>
+  Proposes a way for workstations to lend idle GPU time to a Kubernetes queue and reclaim it when local work resumes.
 
 ### Operating system
 
-| Project | What it does | State |
-| :--- | :--- | :--- |
-| [**Aegis-OS**](https://tekmora.github.io/Aegis-OS/) | Image-based Linux; no product image and no hardware boot yet. | in development |
-| [**nucleus**](https://tekmora.github.io/nucleus/) | Builds, hardens and signs Linux kernels as Debian packages for `imago`. | released |
-| [**imago**](https://tekmora.github.io/imago/) | Hardened OS image forge on Ubuntu 26.04. | in development |
+- [**Aegis-OS**](https://tekmora.github.io/Aegis-OS/) · *in development*<br>
+  Image-based Linux; no product image and no hardware boot yet.
+
+- [**nucleus**](https://tekmora.github.io/nucleus/) · *released*<br>
+  Builds, hardens and signs Linux kernels as Debian packages for `imago`.
+
+- [**imago**](https://tekmora.github.io/imago/) · *in development*<br>
+  Hardened OS image forge on Ubuntu 26.04.
 
 ### Research
 
-| Project | What it does | State |
-| :--- | :--- | :--- |
-| [**20-watts-was-enough**](https://www.cordana.dev/) | Research blueprint for energy-efficient AI. | released |
+- [**20-watts-was-enough**](https://www.cordana.dev/) · *released*<br>
+  Research blueprint for energy-efficient AI.
 
 ### How they relate
 
@@ -98,6 +115,10 @@ knowledge -->|serves facts over| mcp
   set legal precedent.
 - **Epitrop** (*eh-PEE-trop*): Greek *epitropos*, appointed trustee.
 - **Diallak** (*dee-AHL-lak*): Greek *diallaktes*, impartial mediator.
+- **ActaSig** (*AK-tah-sig*) combines *acta*, recorded proceedings, with signature.
+- **QDO** (*cue-dee-oh*) stands for Queue-Drain Optimizer.
+- **XeVisor** (*zee-VY-zor*) pairs the Intel Xe driver name with a visor.
+- **Nodavia** (*noh-DAH-vee-ah*) combines node and *via*, a route.
 
 ## Contribute
 
