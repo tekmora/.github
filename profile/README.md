@@ -28,9 +28,10 @@ Tekmora makes open tools for building software with AI agents, where a claim cou
 - **Run the Codacy MCP server in a container:** copy the command from
   [mcp-images](https://tekmora.github.io/mcp-images/getting-started/); it names
   the image version.
-- **Install hardened, signed Linux kernels:** use the released Debian packages
-  from [Nucleus](https://tekmora.github.io/nucleus/).
-- **Share a GPU between models.** [Preview QDO](https://tekmora.github.io/qdo/) to see how it drains pending requests before a model swap.
+- **Install a hardened Linux kernel:** verify the signed checksums for the
+  [Nucleus](https://tekmora.github.io/nucleus/) Debian packages before installing.
+- **Share a GPU between models:** preview [QDO](https://tekmora.github.io/qdo/)
+  to see how it drains pending requests before a model swap.
 
 ## Projects
 
@@ -76,7 +77,7 @@ Tekmora makes open tools for building software with AI agents, where a claim cou
   Image-based Linux; no product image and no hardware boot yet.
 
 - [**nucleus**](https://tekmora.github.io/nucleus/) · *released*<br>
-  Builds, hardens and signs Linux kernels as Debian packages for `imago`.
+  Builds hardened Linux kernels for `imago` and signs the checksums of the Debian packages.
 
 - [**imago**](https://tekmora.github.io/imago/) · *in development*<br>
   Hardened OS image forge on Ubuntu 26.04.
@@ -96,7 +97,7 @@ classDef step fill:#111a35,stroke:#3b82f6,stroke-width:2px,color:#e2e8f0
 classDef decide fill:#111a35,stroke:#8b5cf6,stroke-width:2px,color:#e2e8f0
 praetor["praetor<br/>repository governance"]:::decide
 repos["Tekmora repositories<br/>compiled AGENTS.md"]:::step
-nucleus["nucleus<br/>signed Linux kernels"]:::input
+nucleus["nucleus<br/>Linux kernel packages"]:::input
 imago["imago<br/>hardened OS images"]:::step
 knowledge["knowledge<br/>inventory and signed registry"]:::input
 mcp["MCP retrieval"]:::step
@@ -115,10 +116,13 @@ knowledge -->|serves facts over| mcp
   set legal precedent.
 - **Epitrop** (*eh-PEE-trop*): Greek *epitropos*, appointed trustee.
 - **Diallak** (*dee-AHL-lak*): Greek *diallaktes*, impartial mediator.
-- **ActaSig** (*AK-tah-sig*) combines *acta*, recorded proceedings, with signature.
-- **QDO** (*cue-dee-oh*) stands for Queue-Drain Optimizer.
-- **XeVisor** (*zee-VY-zor*) pairs the Intel Xe driver name with a visor.
-- **Nodavia** (*noh-DAH-vee-ah*) combines node and *via*, a route.
+- **ActaSig** (*AK-tah-sig*): Latin *acta*, recorded proceedings, plus *signature*.
+- **QDO** (*cue-dee-oh*): Queue-Drain Optimizer.
+- **Cordana Gateway** (*kor-DAH-nah GATE-way*): the Cordana name in
+  [`cordana-litellmctl`](https://github.com/tekmora/gateway/tree/main/tools/cordana-litellmctl)
+  paired with *gateway*, the access point for inspecting a LiteLLM proxy.
+- **XeVisor** (*zee-VY-zor*): the Intel Xe driver name paired with *visor*.
+- **Nodavia** (*noh-DAH-vee-ah*): *node* and Latin *via*, a route.
 
 ## Contribute
 
