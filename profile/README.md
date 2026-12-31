@@ -52,7 +52,7 @@ Tekmora makes open tools for building software with AI agents, where a claim cou
 ### Knowledge
 
 - [**knowledge**](https://tekmora.github.io/knowledge/) · *in development*<br>
-  Inventory indexer, signed registry and MCP retrieval.
+  Inventory indexer, signed registry and MCP retrieval. No release yet.
 
 - [**mcp-images**](https://tekmora.github.io/mcp-images/) · *released*<br>
   Container images of third-party MCP servers; one image so far, for Codacy.
@@ -74,7 +74,7 @@ Tekmora makes open tools for building software with AI agents, where a claim cou
 ### Operating system
 
 - [**Aegis-OS**](https://tekmora.github.io/Aegis-OS/) · *in development*<br>
-  Image-based Linux; no product image and no hardware boot yet.
+  Image-based Linux. No release, product image or hardware boot yet.
 
 - [**nucleus**](https://tekmora.github.io/nucleus/) · *released*<br>
   Builds hardened Linux kernels for `imago` and signs the checksums of the Debian packages.
