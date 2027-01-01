@@ -62,7 +62,7 @@ Tekmora makes open tools for building software with AI agents, where a claim cou
 - [**QDO**](https://tekmora.github.io/qdo/) · *in development*<br>
   Drains queued requests before swapping language models on a GPU.
 
-- [**Cordana Gateway**](https://tekmora.github.io/gateway/) · *in development*<br>
+- [**Gateway**](https://tekmora.github.io/gateway/) · *in development*<br>
   Lets agents inspect a LiteLLM proxy through a fixed set of read-only queries.
 
 - [**XeVisor**](https://tekmora.github.io/xevisor/) · *in development*<br>
@@ -118,9 +118,7 @@ knowledge -->|serves facts over| mcp
 - **Diallak** (*dee-AHL-lak*): Greek *diallaktes*, impartial mediator.
 - **ActaSig** (*AK-tah-sig*): Latin *acta*, recorded proceedings, plus *signature*.
 - **QDO** (*cue-dee-oh*): Queue-Drain Optimizer.
-- **Cordana Gateway** (*kor-DAH-nah GATE-way*): the Cordana name in
-  [`cordana-litellmctl`](https://github.com/tekmora/gateway/tree/main/tools/cordana-litellmctl)
-  paired with *gateway*, the access point for inspecting a LiteLLM proxy.
+- **Gateway** (*GATE-way*): the plain English word, the access point for inspecting a LiteLLM proxy.
 - **XeVisor** (*zee-VY-zor*): the Intel Xe driver name paired with *visor*.
 - **Nodavia** (*noh-DAH-vee-ah*): *node* and Latin *via*, a route.
 
